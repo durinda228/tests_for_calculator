@@ -16,7 +16,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(div(10, 2), 5)
 
     def test_div_zero(self):
-        with unittest.assertRaises(self, ValueError):
+        with self.assertRaises(ValueError):
             div(5, 0)
 
 if __name__ == '__main__':
